@@ -1,0 +1,133 @@
+/* Container */
+.table-container {
+  width: 90%;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Table */
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.product-table th {
+  background-color: #1976d2; /* blue */
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+/* Rows */
+.product-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Zebra striping */
+.product-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover effect */
+.product-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* No data */
+.no-data {
+  text-align: center;
+  padding: 20px;
+  font-weight: 500;
+  color: #888;
+}
+
+/* Button */
+.btn-update {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Button hover */
+.btn-update:hover {
+  background-color: #0b7dda;
+}
+.search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn-delete {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-left: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-delete:hover {
+  background-color: #d32f2f;
+}
+
+.search-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  width: 150px;
+}
+
+.search-btn:hover {
+  background-color: #333; /* slightly lighter on hover */
+}
+.input-error {
+  border: 1px solid red;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.loader {
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #007bff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
