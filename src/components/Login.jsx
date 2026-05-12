@@ -77,7 +77,9 @@ export default function Login({ onLogin }) {
 
   // ✅ OAuth2 Login
   const handleGoogleLogin = () => {
-    window.location.href = `${API_URL}/oauth2/authorization/google`;
+    console.log("API_URL Google::", API_URL);
+    // window.location.href = `${API_URL}/oauth2/authorization/google`;
+    window.location.href = `http://localhost:8081/oauth2/authorization/google`;
   };
 
   return (
